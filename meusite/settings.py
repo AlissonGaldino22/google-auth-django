@@ -101,8 +101,8 @@ AUTHENTICATION_BACKENDS = [
 ]
 
 # Configurações do Google OAuth2
-SOCIAL_AUTH_GOOGLE_OAUTH2_KEY = '547962777288-0hhv5h7e3fep7n0ld2sjnhj12o2jokch.apps.googleusercontent.com'
-SOCIAL_AUTH_GOOGLE_OAUTH2_SECRET = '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'
+SOCIAL_AUTH_GOOGLE_OAUTH2_KEY = ''
+SOCIAL_AUTH_GOOGLE_OAUTH2_SECRET = ''
 
 # URLs de redirecionamento
 LOGIN_URL = '/auth/login/google-oauth2/'
